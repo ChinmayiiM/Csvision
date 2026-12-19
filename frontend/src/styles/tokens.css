@@ -1,0 +1,127 @@
+:root {
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --surface-canvas: #f3f5f9;
+  --surface-card: #ffffff;
+  --surface-subtle: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Default / Fallback accent (Obsidian-Indigo) */
+  --surface-sidebar: #0d1229;
+  --surface-sidebar-elevated: rgba(99, 102, 241, 0.22);
+  --sidebar-border: rgba(148, 163, 184, 0.16);
+  --sidebar-text: #e2e8f0;
+  --sidebar-muted: #94a3b8;
+  --sidebar-active-border: #818cf8;
+  --sidebar-active-text: #ffffff;
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.07);
+  --sidebar-badge-bg: rgba(129, 140, 248, 0.2);
+  --sidebar-badge-fg: #c7d2fe;
+
+  --accent-primary: #4f46e5;
+  --accent-primary-hover: #4338ca;
+  --accent-primary-soft: #eef2ff;
+  --accent-secondary: #0f766e;
+  --accent-secondary-soft: #ccfbf1;
+
+  --hero-gradient: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #4338ca 100%);
+  --hero-text: #ffffff;
+  --hero-subtext: rgba(224, 231, 255, 0.88);
+  --hero-border: rgba(129, 140, 248, 0.35);
+
+  --status-ok-bg: #dcfce7;
+  --status-ok-fg: #166534;
+  --status-info-bg: #dbeafe;
+  --status-info-fg: #1e40af;
+  --status-warn-bg: #fef3c7;
+  --status-warn-fg: #92400e;
+  --status-err-bg: #fee2e2;
+  --status-err-fg: #991b1b;
+  --focus-ring: 0 0 0 3px rgba(79, 70, 229, 0.24);
+  --radius-sm: 0.5rem;
+  --radius-md: 0.85rem;
+  --radius-lg: 1.15rem;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.1);
+}
+
+/* Role Theme 1: ADMIN CONSOLE — Obsidian-Indigo dark sidebar */
+[data-role-theme='admin'] {
+  --surface-canvas: #f3f4fa;
+  --surface-sidebar: linear-gradient(180deg, #090d20 0%, #111836 60%, #181c45 100%);
+  --surface-sidebar-elevated: rgba(99, 102, 241, 0.22);
+  --sidebar-border: rgba(148, 163, 184, 0.16);
+  --sidebar-text: #e2e8f0;
+  --sidebar-muted: #94a3b8;
+  --sidebar-active-border: #818cf8;
+  --sidebar-active-text: #ffffff;
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.07);
+  --sidebar-badge-bg: rgba(129, 140, 248, 0.22);
+  --sidebar-badge-fg: #e0e7ff;
+
+  --accent-primary: #4f46e5;
+  --accent-primary-hover: #4338ca;
+  --accent-primary-soft: #eef2ff;
+  --focus-ring: 0 0 0 3px rgba(79, 70, 229, 0.24);
+
+  --hero-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #3730a3 100%);
+  --hero-text: #ffffff;
+  --hero-subtext: rgba(224, 231, 255, 0.88);
+  --hero-border: rgba(99, 102, 241, 0.35);
+}
+
+/* Role Theme 2: EDITOR STUDIO — Forest-Teal dark sidebar */
+[data-role-theme='editor'] {
+  --surface-canvas: #f2f8f7;
+  --surface-sidebar: linear-gradient(180deg, #042422 0%, #063733 60%, #0b4a43 100%);
+  --surface-sidebar-elevated: rgba(45, 212, 191, 0.18);
+  --sidebar-border: rgba(94, 234, 212, 0.18);
+  --sidebar-text: #dcfce7;
+  --sidebar-muted: #99d5cc;
+  --sidebar-active-border: #2dd4bf;
+  --sidebar-active-text: #ffffff;
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.08);
+  --sidebar-badge-bg: rgba(45, 212, 191, 0.22);
+  --sidebar-badge-fg: #ccfbf1;
+
+  --accent-primary: #0f766e;
+  --accent-primary-hover: #0d625b;
+  --accent-primary-soft: #ccfbf1;
+  --focus-ring: 0 0 0 3px rgba(15, 118, 110, 0.24);
+
+  --hero-gradient: linear-gradient(135deg, #042f2e 0%, #115e59 58%, #0f766e 100%);
+  --hero-text: #ffffff;
+  --hero-subtext: rgba(204, 251, 241, 0.9);
+  --hero-border: rgba(45, 212, 191, 0.32);
+}
+
+/* Role Theme 3: READ-ONLY VIEW — Crisp Light/White sidebar with Warm Amber accent */
+[data-role-theme='viewer'] {
+  --surface-canvas: #fbfaf7;
+  --surface-sidebar: #ffffff;
+  --surface-sidebar-elevated: #fef3c7;
+  --sidebar-border: #e5e7eb;
+  --sidebar-text: #334155;
+  --sidebar-muted: #64748b;
+  --sidebar-active-border: #d97706;
+  --sidebar-active-text: #92400e;
+  --sidebar-hover-bg: #fffbeb;
+  --sidebar-badge-bg: #fef3c7;
+  --sidebar-badge-fg: #92400e;
+
+  --accent-primary: #d97706;
+  --accent-primary-hover: #b45309;
+  --accent-primary-soft: #fef3c7;
+  --focus-ring: 0 0 0 3px rgba(217, 119, 6, 0.24);
+
+  --hero-gradient: linear-gradient(135deg, #fffbeb 0%, #fef3c7 60%, #fde68a 100%);
+  --hero-text: #451a03;
+  --hero-subtext: #78350f;
+  --hero-border: #fcd34d;
+}
